@@ -18,7 +18,7 @@ theorem erdos_348 :
     { (m, n) | (m) (n) (_ : m < n) (a : ℕ → ℕ) (_ : Monotone a)
       (_ : ∀ s, s.card = m → IsAddCompleteNatSeq' (Function.updateFinset a s 0))
         (_ : ∀ t, t.card = n → ¬IsAddCompleteNatSeq' (Function.updateFinset a t 0)) } =
-    erdos_348.answer := by
-  sorry -- scaffold: to be replaced by the proof
+    erdos_348.answer :=
+  erdos_348_main
 
 end Erdos348
