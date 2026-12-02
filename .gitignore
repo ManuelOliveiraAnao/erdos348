@@ -2,3 +2,6 @@
 /.lake/
 /docbuild/.lake/
 
+
+# Local working notes (not published)
+/CLAUDE.md
