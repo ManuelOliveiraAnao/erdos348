@@ -29,7 +29,12 @@ open Finset Function Nat
 
 /-- The partial sums of `1, 1, 2, 3, 5, …`: `F₁ + ⋯ + Fₙ = F_{n+2} - 1`. -/
 theorem sum_range_fib_succ (n : ℕ) : ∑ k ∈ range n, fib (k + 1) + 1 = fib (n + 2) := by
-  sorry
+  induction n with
+  | zero => rfl
+  | succ n ih =>
+    rw [sum_range_succ]
+    have h : fib (n + 1 + 2) = fib (n + 1) + fib (n + 2) := fib_add_two
+    omega
 
 /-- Every natural number `n` is at most `fib (n + 2)`. -/
 theorem le_fib_add_two (n : ℕ) : n ≤ fib (n + 2) :=
