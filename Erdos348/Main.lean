@@ -27,7 +27,7 @@ theorem erdos_348_main :
   constructor
   · rintro ⟨m, n, hmn, a, ha, h₁, h₂, he⟩
     obtain ⟨rfl, rfl⟩ := Prod.mk.inj he
-    exact ⟨hmn, le_one_of_isWitness hmn ⟨ha, h₁, h₂⟩⟩
+    exact ⟨hmn, le_one_of_isWitness ⟨ha, h₁, h₂⟩⟩
   · rintro ⟨hmn, hm⟩
     obtain rfl | rfl : m = 0 ∨ m = 1 := by omega
     · obtain ⟨ha, h₁, h₂⟩ := isWitness_two_pow.mono_right hmn
