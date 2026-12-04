@@ -34,7 +34,7 @@ Remarks:
 
 ## Order of work
 
-1. **Compression** (`Erdos348/Compress.lean`): definition, same subset sums, monotone, positive.
+1. **Compression** (`Erdos348/Compress.lean`): definition, same subset sums, monotone, positive. ✅
 2. **Lemma 3** (`Erdos348/Slack.lean`), using the clean argument: if `a_{k+1} ≥ S_k − a_i + 2`
    for infinitely many `k`, then `S_k − a_i + 1` is missing after deleting `a_i`.
 3. **Theorem 2** (`Erdos348/CentralInterval.lean`): first a complete paper proof in
