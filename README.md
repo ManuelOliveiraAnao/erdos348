@@ -62,6 +62,9 @@ completeness allows finitely many exceptions.
 | [`Erdos348/Brown.lean`](Erdos348/Brown.lean) | Brown's completeness criterion. |
 | [`Erdos348/PowersOfTwo.lean`](Erdos348/PowersOfTwo.lean) | The case `m = 0`. |
 | [`Erdos348/Fibonacci.lean`](Erdos348/Fibonacci.lean) | The case `m = 1`. |
+| [`Erdos348/Bounded.lean`](Erdos348/Bounded.lean) | `m ≥ 2`: the bounded case. |
+| [`Erdos348/Compress.lean`](Erdos348/Compress.lean) | Closing up the gaps left by deleted terms. |
+| [`Erdos348/Slack.lean`](Erdos348/Slack.lean) | Geneson's Lemma 3: the prefix slack tends to infinity. |
 | [`Erdos348/Impossibility.lean`](Erdos348/Impossibility.lean) | The case `m ≥ 2` (in progress). |
 | [`Erdos348/Main.lean`](Erdos348/Main.lean) | Assembles the main theorem from the three cases. |
 

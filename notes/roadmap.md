@@ -14,7 +14,7 @@ le_one_of_isWitness                         (m ≥ 2 impossible)            ✅ 
    └─ unbounded case: exists_complete_deletion_of_not_bddAbove          ⏳ sorry
       ├─ (R) remove leading zeros / compress deletions to a positive monotone sequence
       └─ Proposition 5 (extension), iterated n times from D = ∅
-         ├─ Lemma 3 (slack δ_j → ∞, also after any finite deletion)
+         ├─ Lemma 3 (slack δ_j → ∞, also after any finite deletion)           ✅ Slack.lean
          ├─ Theorem 2 (central interval [T, S_N − T] ⊆ P_N for large N)
          │  ├─ Lemma 6 (missing x in the central interval is S_j − u, 0 ≤ u < T)
          │  ├─ Lemma 7, Lemma 8 (states, labels)
@@ -35,8 +35,10 @@ Remarks:
 ## Order of work
 
 1. **Compression** (`Erdos348/Compress.lean`): definition, same subset sums, monotone, positive. ✅
-2. **Lemma 3** (`Erdos348/Slack.lean`), using the clean argument: if `a_{k+1} ≥ S_k − a_i + 2`
-   for infinitely many `k`, then `S_k − a_i + 1` is missing after deleting `a_i`.
+2. **Lemma 3** (`Erdos348/Slack.lean`). ✅ Proved in a version *with tolerance `C`*: it is
+   enough that, after deleting any single term, every large `y` lies at most `C` above a subset
+   sum. With `C = 0` this is the paper's Lemma 3; with `C = ∑_{j∈D} a_j` it applies to the
+   compression `A \ D`, which replaces the paper's one-line index-shift argument.
 3. **Theorem 2** (`Erdos348/CentralInterval.lean`): first a complete paper proof in
    `notes/central_interval.md`, reviewed before any Lean. The paper's bounded sub-case is to be
    rewritten.
